@@ -1,5 +1,5 @@
 # Telangana-water-level-monitoring-dashboard
-# SPARC — Telangana Water Level Monitoring System
+# SPARC - Telangana Water Level Monitoring System
 
 ## About the Project
 
